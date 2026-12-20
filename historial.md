@@ -1,3 +1,9 @@
+## Lanzamiento de versión de mantenimiento 1.0.10
+
+- Corrección de errores menores
+- Actualizar dependencias
+
+---------------------------------
 ## Lanzamiento de versińo de mantenimiento 1.0.9
 
 - Correción de errores menores
